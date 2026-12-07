@@ -1,4 +1,4 @@
-var CACHE = 'loop-v1';
+var CACHE = 'loop-v2';
 var FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'data/en-words.js', 'data/en-phrasal.js', 'data/en-academic.js', 'data/en-phrases.js', 'data/math.js', 'data/physics.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];

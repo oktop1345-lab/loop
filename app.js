@@ -14,7 +14,7 @@ function mmss(ms) { var s = Math.max(0, Math.ceil(ms / 1000)); var m = Math.floo
 
 /* ---------- state ---------- */
 var KEY = 'loop.v1';
-function defaults() { return { cards: {}, custom: [], off: {}, stats: {}, plans: {}, slips: [], settings: { newPerDay: 15, goal: 20, pomo: 25, brk: 5, theme: 'auto' }, timer: null }; }
+function defaults() { return { cards: {}, custom: [], off: {}, stats: {}, plans: {}, slips: [], settings: { newPerDay: 15, goal: 20, pomo: 25, brk: 5, theme: 'light' }, timer: null }; }
 var S = (function () {
   var d = defaults();
   try {
